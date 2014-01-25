@@ -1,0 +1,1 @@
+http://open.taobao.com/doc/detail.htm?id=66&qq-pf-to=pcqq.c2c
