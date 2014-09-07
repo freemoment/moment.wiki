@@ -13,7 +13,8 @@ error - If called, signals that there was an error. It takes an optional paramet
 
 js：
 
-//查找：
+**//查找：**
+
 Parse.Cloud.define("getOne", function(request, response) {
 
        // 定义一个对象,UmbrellaContribution是DB的表对象
@@ -39,7 +40,8 @@ Parse.Cloud.define("getOne", function(request, response) {
 
 
 
-// 查找个数：
+**// 查找个数：**
+
 var GameScore = Parse.Object.extend("GameScore");
 var query = new Parse.Query(GameScore);
 query.equalTo("playerName", "Sean Plott");
@@ -55,17 +57,19 @@ query.count({
 
 
 
-// insert,插入数据
-// 定义一个对象,
+**// insert,插入数据**
+**// 定义一个对象,**
+
 var GameScore = Parse.Object.extend("GameScore");
 var gameScore = new GameScore();
  
-// 给新对象赋值
+**// 给新对象赋值**
+
 gameScore.set("score", 1337);
 gameScore.set("playerName", "Sean Plott");
 gameScore.set("cheatMode", false);
  
-// 插入数据库
+**// 插入数据库**
 gameScore.save(null, {
   success: function(gameScore) {
     // Execute any logic that should take place after the object is saved.
@@ -80,8 +84,9 @@ gameScore.save(null, {
 
 
 
-// 更新，update
-// Create the object.
+**// 更新，update**
+**// Create the object.**
+
 var GameScore = Parse.Object.extend("GameScore");
 var gameScore = new GameScore();
  
@@ -108,7 +113,8 @@ gameScore.save(null, {
 });
 
 
-// delete, 删除 myObject
+**// delete, 删除 myObject**
+
 myObject.destroy({
   success: function(myObject) {
     // The object was deleted from the Parse Cloud.
@@ -120,7 +126,8 @@ myObject.destroy({
 });
 
 
-// 对象除了string，num，还可以嵌套 js的 array， object在 parse对象里。
+**// 对象除了string，num，还可以嵌套 js的 array， object在 parse对象里。**
+
 var number = 42;
 var string = "the number is " + number;
 var date = new Date();
@@ -141,7 +148,8 @@ bigObject.save();
 
 
 
-//条件查询：
+**//条件查询：**
+
 多个query写在一起，相当于and连接
 query.notEqualTo("playerName", "Michael Yabuti");
 query.greaterThan("playerAge", 18);
@@ -171,7 +179,8 @@ query.select("score", "playerName");
 
 
 
-//or的用法：
+**//or的用法：**
+
 var lotsOfWins = new Parse.Query("Player");
 lotsOfWins.greaterThan("wins", 150);
  
@@ -190,8 +199,9 @@ mainQuery.find({
 
 
 
-//关系：一对一：
-// Declare the types.
+**//关系：一对一：**
+**// Declare the types.**
+
 var Post = Parse.Object.extend("Post");
 var Comment = Parse.Object.extend("Comment");
  
