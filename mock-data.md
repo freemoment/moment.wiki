@@ -14,7 +14,7 @@
 
 当前登录的用户id
 
->>
+```
 input:
 curl -X POST \
   -H "X-Parse-Application-Id: kROGl6gEeaU2sLlQmyvZc5M9w8KvPrLrEFpY6njO" \
@@ -25,7 +25,7 @@ curl -X POST \
 
 output:
 {"result":[{"__type":"Object","className":"_User","createdAt":"2014-06-27T10:00:09.485Z","email":"tom@gmail.com","emailVerified":false,"gender":1,"nickName":"Tom","objectId":"GRELiuFcG7","updatedAt":"2014-08-23T10:38:05.688Z","username":"tom"},{"__type":"Object","className":"_User","createdAt":"2014-08-23T10:37:39.471Z","email":"jim@gmail.com","emailVerified":false,"gender":1,"nickName":"Jim","objectId":"PNiL1A7VyW","updatedAt":"2014-08-23T10:39:01.540Z","username":"jim"},{"__type":"Object","className":"_User","createdAt":"2014-08-23T10:39:18.527Z","email":"sam@gmail.com","emailVerified":false,"gender":1,"nickName":"Sam","objectId":"tsAjIMjhbY","updatedAt":"2014-08-23T10:39:33.310Z","username":"sam"},{"__type":"Object","className":"_User","createdAt":"2014-08-23T10:39:45.976Z","email":"mary@gmail.com","emailVerified":false,"gender":0,"nickName":"Mary","objectId":"VcgOvSc89Q","updatedAt":"2014-08-23T10:40:05.700Z","username":"mary"}]}
->>
+```
 
 3 取无伞&&顺路&&是异性的用户  -- harvey
 
