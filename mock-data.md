@@ -17,11 +17,11 @@
 ```
 input:
 curl -X POST \
-  -H "X-Parse-Application-Id: kROGl6gEeaU2sLlQmyvZc5M9w8KvPrLrEFpY6njO" \
-  -H "X-Parse-REST-API-Key: UEs4bLxoEod6ijywxt5LO8BSnUuT3yKCIj2GohZz" \
-  -H "Content-Type: application/json" \
-  -d '' \
-  https://api.parse.com/1/functions/queryUmberOnes
+  -H "X-AVOSCloud-Application-Id: xmsqdqztg1mm2rotcpg5u72q46n7kc8lok80e2ah7knlaoif" \
+  -H "X-AVOSCloud-Application-Key: qupdvalvuwn08sohmq8pmyvoj4o8c4fajvh37ja46reqybec" \
+  -H "X-AVOSCloud-Application-Production: 0" \
+  -d '{}' \
+  https://leancloud.cn/1.1/functions/queryUmberOnes
 
 output:
 {"result":[{"__type":"Object","className":"_User","createdAt":"2014-06-27T10:00:09.485Z","email":"tom@gmail.com","emailVerified":false,"gender":1,"nickName":"Tom","objectId":"GRELiuFcG7","updatedAt":"2014-08-23T10:38:05.688Z","username":"tom"},{"__type":"Object","className":"_User","createdAt":"2014-08-23T10:37:39.471Z","email":"jim@gmail.com","emailVerified":false,"gender":1,"nickName":"Jim","objectId":"PNiL1A7VyW","updatedAt":"2014-08-23T10:39:01.540Z","username":"jim"},{"__type":"Object","className":"_User","createdAt":"2014-08-23T10:39:18.527Z","email":"sam@gmail.com","emailVerified":false,"gender":1,"nickName":"Sam","objectId":"tsAjIMjhbY","updatedAt":"2014-08-23T10:39:33.310Z","username":"sam"},{"__type":"Object","className":"_User","createdAt":"2014-08-23T10:39:45.976Z","email":"mary@gmail.com","emailVerified":false,"gender":0,"nickName":"Mary","objectId":"VcgOvSc89Q","updatedAt":"2014-08-23T10:40:05.700Z","username":"mary"}]}
@@ -34,11 +34,11 @@ output:
 ```
 input:
 curl -X POST \
-  -H "X-Parse-Application-Id: kROGl6gEeaU2sLlQmyvZc5M9w8KvPrLrEFpY6njO" \
-  -H "X-Parse-REST-API-Key: UEs4bLxoEod6ijywxt5LO8BSnUuT3yKCIj2GohZz" \
-  -H "Content-Type: application/json" \
-  -d '' \
-  https://api.parse.com/1/functions/queryNoUmberOnes
+  -H "X-AVOSCloud-Application-Id: xmsqdqztg1mm2rotcpg5u72q46n7kc8lok80e2ah7knlaoif" \
+  -H "X-AVOSCloud-Application-Key: qupdvalvuwn08sohmq8pmyvoj4o8c4fajvh37ja46reqybec" \
+  -H "X-AVOSCloud-Application-Production: 0" \
+  -d '{}' \
+  https://leancloud.cn/1.1/functions/queryNoUmberOnes
 
 
 output:
@@ -51,11 +51,11 @@ output:
 ```
 input:
 curl -X POST \
-  -H "X-Parse-Application-Id: kROGl6gEeaU2sLlQmyvZc5M9w8KvPrLrEFpY6njO" \
-  -H "X-Parse-REST-API-Key: UEs4bLxoEod6ijywxt5LO8BSnUuT3yKCIj2GohZz" \
-  -H "Content-Type: application/json" \
+  -H "X-AVOSCloud-Application-Id: xmsqdqztg1mm2rotcpg5u72q46n7kc8lok80e2ah7knlaoif" \
+  -H "X-AVOSCloud-Application-Key: qupdvalvuwn08sohmq8pmyvoj4o8c4fajvh37ja46reqybec" \
+  -H "X-AVOSCloud-Application-Production: 0" \
   -d '{"status":31}' \
-  https://api.parse.com/1/functions/InOneUmberCount
+  https://leancloud.cn/1.1/functions/InOneUmberCount
 
 output:
 {"result":1}
@@ -63,11 +63,11 @@ output:
 
 input:
 curl -X POST \
-  -H "X-Parse-Application-Id: kROGl6gEeaU2sLlQmyvZc5M9w8KvPrLrEFpY6njO" \
-  -H "X-Parse-REST-API-Key: UEs4bLxoEod6ijywxt5LO8BSnUuT3yKCIj2GohZz" \
-  -H "Content-Type: application/json" \
+  -H "X-AVOSCloud-Application-Id: xmsqdqztg1mm2rotcpg5u72q46n7kc8lok80e2ah7knlaoif" \
+  -H "X-AVOSCloud-Application-Key: qupdvalvuwn08sohmq8pmyvoj4o8c4fajvh37ja46reqybec" \
+  -H "X-AVOSCloud-Application-Production: 0" \
   -d '{"status":31}' \
-  https://api.parse.com/1/functions/InOneUmberCountwwwwww
+  https://leancloud.cn/1.1/functions/InOneUmberCountwwwwww
 
 output:(error output)
 {"code":141,"error":"function not found"}
@@ -79,22 +79,22 @@ output:(error output)
 ```
 input：
   curl -X POST \
-  -H "X-Parse-Application-Id: kROGl6gEeaU2sLlQmyvZc5M9w8KvPrLrEFpY6njO" \
-  -H "X-Parse-REST-API-Key: UEs4bLxoEod6ijywxt5LO8BSnUuT3yKCIj2GohZz" \
-  -H "Content-Type: application/json" \
+  -H "X-AVOSCloud-Application-Id: xmsqdqztg1mm2rotcpg5u72q46n7kc8lok80e2ah7knlaoif" \
+  -H "X-AVOSCloud-Application-Key: qupdvalvuwn08sohmq8pmyvoj4o8c4fajvh37ja46reqybec" \
+  -H "X-AVOSCloud-Application-Production: 0" \
   -d '{"userId":"testone111","toUserId":"testtwo1"}' \
-  https://api.parse.com/1/functions/requestToSomeone
+  https://leancloud.cn/1.1/functions/requestToSomeone
 
 output:
 {"result":"success"}
 
 input：
   curl -X POST \
-  -H "X-Parse-Application-Id: kROGl6gEeaU2sLlQmyvZc5M9w8KvPrLrEFpY6njO" \
-  -H "X-Parse-REST-API-Key: UEs4bLxoEod6ijywxt5LO8BSnUuT3yKCIj2GohZz" \
-  -H "Content-Type: application/json" \
+  -H "X-AVOSCloud-Application-Id: xmsqdqztg1mm2rotcpg5u72q46n7kc8lok80e2ah7knlaoif" \
+  -H "X-AVOSCloud-Application-Key: qupdvalvuwn08sohmq8pmyvoj4o8c4fajvh37ja46reqybec" \
+  -H "X-AVOSCloud-Application-Production: 0" \
   -d '{"userId":"testone111","toUserId":"testtwo1"}' \
-  https://api.parse.com/1/functions/requestToSomeone222222
+  https://leancloud.cn/1.1/functions/requestToSomeone222222
 
 output:(error output)
 {"code":141,"error":"function not found"}
@@ -108,11 +108,11 @@ output:(error output)
 ```
 input：
   curl -X POST \
-  -H "X-Parse-Application-Id: kROGl6gEeaU2sLlQmyvZc5M9w8KvPrLrEFpY6njO" \
-  -H "X-Parse-REST-API-Key: UEs4bLxoEod6ijywxt5LO8BSnUuT3yKCIj2GohZz" \
-  -H "Content-Type: application/json" \
+  -H "X-AVOSCloud-Application-Id: xmsqdqztg1mm2rotcpg5u72q46n7kc8lok80e2ah7knlaoif" \
+  -H "X-AVOSCloud-Application-Key: qupdvalvuwn08sohmq8pmyvoj4o8c4fajvh37ja46reqybec" \
+  -H "X-AVOSCloud-Application-Production: 0" \
   -d '{"userId":"testone11","toUserId":"testtwo1"}' \
-  https://api.parse.com/1/functions/cancelRequest
+  https://leancloud.cn/1.1/functions/cancelRequest
 
 output:
 {"result":"success"}
@@ -129,11 +129,11 @@ input：
 被拒绝用户id
 
 curl -X POST \
-  -H "X-Parse-Application-Id: kROGl6gEeaU2sLlQmyvZc5M9w8KvPrLrEFpY6njO" \
-  -H "X-Parse-REST-API-Key: UEs4bLxoEod6ijywxt5LO8BSnUuT3yKCIj2GohZz" \
-  -H "Content-Type: application/json" \
+  -H "X-AVOSCloud-Application-Id: xmsqdqztg1mm2rotcpg5u72q46n7kc8lok80e2ah7knlaoif" \
+  -H "X-AVOSCloud-Application-Key: qupdvalvuwn08sohmq8pmyvoj4o8c4fajvh37ja46reqybec" \
+  -H "X-AVOSCloud-Application-Production: 0" \
   -d '{"userId":"testone11","toUserId":"testtwo1"}' \
-  https://api.parse.com/1/functions/rejectRequest
+  https://leancloud.cn/1.1/functions/rejectRequest
 
 output:
 {"result":"success"}
@@ -147,11 +147,11 @@ input：
 被接受用户id
 
 curl -X POST \
-  -H "X-Parse-Application-Id: kROGl6gEeaU2sLlQmyvZc5M9w8KvPrLrEFpY6njO" \
-  -H "X-Parse-REST-API-Key: UEs4bLxoEod6ijywxt5LO8BSnUuT3yKCIj2GohZz" \
-  -H "Content-Type: application/json" \
+  -H "X-AVOSCloud-Application-Id: xmsqdqztg1mm2rotcpg5u72q46n7kc8lok80e2ah7knlaoif" \
+  -H "X-AVOSCloud-Application-Key: qupdvalvuwn08sohmq8pmyvoj4o8c4fajvh37ja46reqybec" \
+  -H "X-AVOSCloud-Application-Production: 0" \
   -d '{"userId":"testone11","toUserId":"testtwo1"}' \
-  https://api.parse.com/1/functions/agreeRequest
+  https://leancloud.cn/1.1/functions/agreeRequest
 
 
 output:
@@ -168,11 +168,11 @@ output:
 ```
 input:
 curl -X POST \
-  -H "X-Parse-Application-Id: kROGl6gEeaU2sLlQmyvZc5M9w8KvPrLrEFpY6njO" \
-  -H "X-Parse-REST-API-Key: UEs4bLxoEod6ijywxt5LO8BSnUuT3yKCIj2GohZz" \
-  -H "Content-Type: application/json" \
-  -d '' \
-  https://api.parse.com/1/functions/queryUmberOnes
+  -H "X-AVOSCloud-Application-Id: xmsqdqztg1mm2rotcpg5u72q46n7kc8lok80e2ah7knlaoif" \
+  -H "X-AVOSCloud-Application-Key: qupdvalvuwn08sohmq8pmyvoj4o8c4fajvh37ja46reqybec" \
+  -H "X-AVOSCloud-Application-Production: 0" \
+  -d '{}' \
+  https://leancloud.cn/1.1/functions/queryUmberOnes
 
 
 output:
@@ -185,11 +185,11 @@ output:
 ```
 input:
 curl -X POST \
-  -H "X-Parse-Application-Id: kROGl6gEeaU2sLlQmyvZc5M9w8KvPrLrEFpY6njO" \
-  -H "X-Parse-REST-API-Key: UEs4bLxoEod6ijywxt5LO8BSnUuT3yKCIj2GohZz" \
-  -H "Content-Type: application/json" \
-  -d '' \
-  https://api.parse.com/1/functions/queryMyRequestList
+  -H "X-AVOSCloud-Application-Id: xmsqdqztg1mm2rotcpg5u72q46n7kc8lok80e2ah7knlaoif" \
+  -H "X-AVOSCloud-Application-Key: qupdvalvuwn08sohmq8pmyvoj4o8c4fajvh37ja46reqybec" \
+  -H "X-AVOSCloud-Application-Production: 0" \
+  -d '{}' \
+  https://leancloud.cn/1.1/functions/queryMyRequestList
 
 
 output:
@@ -201,11 +201,11 @@ output:
 ```
 input:
 curl -X POST \
-  -H "X-Parse-Application-Id: kROGl6gEeaU2sLlQmyvZc5M9w8KvPrLrEFpY6njO" \
-  -H "X-Parse-REST-API-Key: UEs4bLxoEod6ijywxt5LO8BSnUuT3yKCIj2GohZz" \
-  -H "Content-Type: application/json" \
-  -d '' \
-  https://api.parse.com/1/functions/finishRegister
+  -H "X-AVOSCloud-Application-Id: xmsqdqztg1mm2rotcpg5u72q46n7kc8lok80e2ah7knlaoif" \
+  -H "X-AVOSCloud-Application-Key: qupdvalvuwn08sohmq8pmyvoj4o8c4fajvh37ja46reqybec" \
+  -H "X-AVOSCloud-Application-Production: 0" \
+  -d '{}' \
+  https://leancloud.cn/1.1/functions/finishRegister
 
 output:
 {"result":{"__type":"Object","className":"_User","createdAt":"2014-06-27T10:00:09.485Z","email":"tom@gmail.com","emailVerified":false,"gender":1,"nickName":"Tom","objectId":"GRELiuFcG7","updatedAt":"2014-08-23T10:38:05.688Z","username":"tom"}}
@@ -215,11 +215,11 @@ output:
 ```
 input:
 curl -X POST \
-  -H "X-Parse-Application-Id: kROGl6gEeaU2sLlQmyvZc5M9w8KvPrLrEFpY6njO" \
-  -H "X-Parse-REST-API-Key: UEs4bLxoEod6ijywxt5LO8BSnUuT3yKCIj2GohZz" \
-  -H "Content-Type: application/json" \
-  -d '' \
-  https://api.parse.com/1/functions/finishlogin
+  -H "X-AVOSCloud-Application-Id: xmsqdqztg1mm2rotcpg5u72q46n7kc8lok80e2ah7knlaoif" \
+  -H "X-AVOSCloud-Application-Key: qupdvalvuwn08sohmq8pmyvoj4o8c4fajvh37ja46reqybec" \
+  -H "X-AVOSCloud-Application-Production: 0" \
+  -d '{}' \
+  https://leancloud.cn/1.1/functions/finishlogin
  
 output:
 {"result":{"__type":"Object","className":"_User","createdAt":"2014-06-27T10:00:09.485Z","email":"tom@gmail.com","emailVerified":false,"gender":1,"nickName":"Tom","objectId":"GRELiuFcG7","updatedAt":"2014-08-23T10:38:05.688Z","username":"tom"}}
@@ -229,11 +229,11 @@ output:
 ```
 input:
 curl -X POST \
-  -H "X-Parse-Application-Id: kROGl6gEeaU2sLlQmyvZc5M9w8KvPrLrEFpY6njO" \
-  -H "X-Parse-REST-API-Key: UEs4bLxoEod6ijywxt5LO8BSnUuT3yKCIj2GohZz" \
-  -H "Content-Type: application/json" \
-  -d '' \
-  https://api.parse.com/1/functions/queryDescForUserName
+  -H "X-AVOSCloud-Application-Id: xmsqdqztg1mm2rotcpg5u72q46n7kc8lok80e2ah7knlaoif" \
+  -H "X-AVOSCloud-Application-Key: qupdvalvuwn08sohmq8pmyvoj4o8c4fajvh37ja46reqybec" \
+  -H "X-AVOSCloud-Application-Production: 0" \
+  -d '{}' \
+  https://leancloud.cn/1.1/functions/queryDescForUserName
  
 output:
 {"result":{"__type":"Object","className":"_User","createdAt":"2014-06-27T10:00:09.485Z","email":"tom@gmail.com","emailVerified":false,"gender":1,"nickName":"Tom","objectId":"GRELiuFcG7","updatedAt":"2014-08-23T10:38:05.688Z","username":"tom"}}
