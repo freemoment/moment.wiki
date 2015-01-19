@@ -2,10 +2,12 @@
 ---------------------
 求一起共伞的人数 其实是求某个状态的人数 不一定是共伞的 取决于入参的status是什么值,方法名有点不通用了
 
-requestToSomeone
+`requestToSomeone`
+--------------------
 参数为空错误提示有误
 
-rejectRequest
+`rejectRequest`
+-----------------
 应该是把原始请求的记录active置为false即可，然后新增加一条拒绝的记录，这条记录不需要置active的状态
 
 modifyEndLocation
