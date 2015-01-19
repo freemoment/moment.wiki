@@ -1,4 +1,4 @@
-InOneUmberCount
+`InOneUmberCount`
 求一起共伞的人数 其实是求某个状态的人数 不一定是共伞的 取决于入参的status是什么值,方法名有点不通用了
 
 requestToSomeone
